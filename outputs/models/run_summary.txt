@@ -1,0 +1,22 @@
+subsample_n = 19800
+full_rows = 50000
+train_n = 17820
+valid_n = 1980
+best_model = Logistic Regression
+best_valid_accuracy = 0.8904
+best_precision_macro = 0.8908
+best_recall_macro = 0.8903
+best_f1_macro = 0.8904
+best_roc_auc = 0.9528
+best_cv_accuracy_mean = 0.8759
+best_cv_accuracy_std = 0.0077
+majority_baseline = 0.5030
+vocab_size = 20000
+model|Logistic Regression|acc=0.8904|prec=0.8908|rec=0.8903|f1=0.8904|auc=0.9528
+model|Linear SVM|acc=0.8899|prec=0.8899|rec=0.8899|f1=0.8899|auc=0.9542
+model|MLP|acc=0.8505|prec=0.8505|rec=0.8505|f1=0.8505|auc=0.9254
+model|Multinomial NB|acc=0.8470|prec=0.8475|rec=0.8471|f1=0.8469|auc=0.9322
+model|XGBoost|acc=0.8455|prec=0.8459|rec=0.8453|f1=0.8454|auc=0.9256
+cv|Linear SVM|mean=0.8833|std=0.0071
+cv|Logistic Regression|mean=0.8759|std=0.0077
+cv|Multinomial NB|mean=0.8546|std=0.0040
