@@ -1,0 +1,6 @@
+Model,Validation Accuracy,Precision (macro),Recall (macro),F1 (macro),ROC-AUC
+Logistic Regression,0.8904,0.8908,0.8903,0.8904,0.9528
+Linear SVM,0.8899,0.8899,0.8899,0.8899,0.9542
+MLP,0.8505,0.8505,0.8505,0.8505,0.9254
+Multinomial NB,0.847,0.8475,0.8471,0.8469,0.9322
+XGBoost,0.8455,0.8459,0.8453,0.8454,0.9256

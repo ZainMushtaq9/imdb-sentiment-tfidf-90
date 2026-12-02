@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+negative,0.9016,0.875,0.8881,984.0
+positive,0.88,0.9056,0.8926,996.0
+accuracy,0.8904,0.8904,0.8904,0.8904
+macro avg,0.8908,0.8903,0.8904,1980.0
+weighted avg,0.8907,0.8904,0.8904,1980.0
